@@ -4,7 +4,14 @@ This page details how to set up the application. Be sure you pay close attention
 
 ## Installation
 
-Application Installation is fairly simple. You download the latest release from [here](https://github.com/Telltale-Modding-Group/IMAP-Editor/releases). Create a folder that will contain the editor application, and simply extract the zip file contents to the that you created. After that simply run the **IMAP_Editor.exe** to run the editor.
+**Application Installation is fairly simple.** 
+
+1. You download the latest release from [here](https://github.com/Telltale-Modding-Group/IMAP-Editor/releases). 
+2. Create a folder that will contain the editor application
+3. Then simply extract the zip file contents to the folder that you have created. 
+4. Run the **IMAP_Editor.exe** to run the editor.
+
+**NOTE:** It's worth mentioning that this app assumes you already have .imap files extracted from the game. If you don't know how to extract .imap files you can use [Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer) to extract .imap files from the game you wish to modify.
 
 **If you do run into an issue, be sure to detail your experiences and issues that you encounter and post it as an issue [here](hhttps://github.com/Telltale-Modding-Group/IMAP-Editor/issues).**
 
