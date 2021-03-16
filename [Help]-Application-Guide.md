@@ -2,7 +2,7 @@
 
 This page details how to set up the application. Be sure you pay close attention and do exactly as written.
 
-**NOTE: It's worth mentioning that we assume you already have .imap files extracted from the game. If you don't know how to extract .imap files you can use [Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer) to extract .imap files from the game you wish to modify.**
+**NOTE: It's worth mentioning that we assume you already have .imap files extracted from the game. If you don't know how to extract .imap files you can use [Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer) or [ttarchexe](http://aluigi.altervista.org/papers.htm#ttarchext) to extract .imap files from the game you wish to modify.**
 
 ## Installation
 
