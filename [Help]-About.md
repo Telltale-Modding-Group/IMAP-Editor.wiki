@@ -30,4 +30,4 @@ If you are developing and want to add your own entries you can change the name t
 
 ### Controller Index Override
 
-This can be left untouched, the default value for this is -1. Through testing, it's been shown that this value doesn't seem to change even with keybinds to controllers. So leave it as is.
+This can be left untouched, the default value for this is -1. Through testing, it's been shown that this value doesn't seem to change even with keybindings to controllers. So leave it as is.
