@@ -24,7 +24,9 @@ This describes the type of event in which the input key code is dealt with. ***B
 
 This input field binds a lua script function name to a function that is written within the lua script files of the game itself. 
 
-If you are developing and want to add your own entries you can change the name to your own Lua function to bind it to a key. NOTE: The function name needs to match the script function name it's calling EXACTLY. *(The function also has to be written as a proper input function, usually with an 'event' keyword passed as a parameter. There are plenty of examples that you'll find within the Input.lua script in every telltale game)*
+If you are developing and want to add your own entries you can change the name to your own Lua function to bind it to a key. 
+
+**NOTE:** The function name needs to match the script function name it's calling EXACTLY. *(The function also has to be written as a proper input function, usually with an 'event' keyword passed as a parameter. There are plenty of examples that you'll find within the Input.lua script in every telltale game)*
 
 - **Controller Index Override** 
 
