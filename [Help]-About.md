@@ -4,15 +4,15 @@ Welcome to the about page. This page will detail what the IMAP editor is about a
 
 ### Summary
 
-This application is designed to edit .imap files that exist within a Telltale game.
+This application is designed to edit ***.imap*** files that exist within a Telltale game. ***.imap*** files can be extracted from a ***.ttarch/.ttarch2*** archive from the game files, and are usually located in an archive that has the suffix ***'_data'***.
 
-.imap = Input Mappings
+***.imap = Input Mappings***
 
-.imap files are responsible for most of the input that you have in a Telltale game. This editor allows you to modify and change/rebind key bindings to whatever you like. In addition to that you can also add or remove existing imap entries, and even add in your own custom imap entries with your custom lua function names.
+***.imap*** files are responsible for most of the input that you have in a Telltale game. This editor allows you to modify and change/rebind key bindings to whatever you like. In addition to that you can also add or remove existing ***.imap*** entries, and even add in your own custom ***.imap*** entries with your custom lua function names.
 
 ### IMAP Fields
 
-- **Input Key Code** - is a dropdown containing all of the different input keys that you can set for the entry. Changing this will change the key to a different keybind for which the current imap entry is called for. *(Worth mentioning that not all input key codes are supported or will be displayed properly on some imap files)*
+- **Input Key Code** - is a dropdown containing all of the different input keys that you can set for the entry. Changing this will change the key to a different keybinding for which the current ***.imap*** entry is called for. *(Worth mentioning that not all input key codes are supported or will be displayed properly on some imap files)*
 
 - **Event Type** - describes the type of event in which the input key code is dealt with. ***BEGIN*** occurs on the frame the key is pressed. ***END*** occurs on the frame the key is released.
 
