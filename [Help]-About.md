@@ -27,6 +27,7 @@ This input field binds a lua/lenc script function name to a function that is wri
 If you are developing and want to add your own entries, you can change the name of an existing field, or a new one, to your own script function to bind it to a key.
 
 **NOTE 1:** The function name needs to match the script function name it's calling EXACTLY. 
+
 **NOTE 2:** The function also has to be written as a proper input function, usually with an 'event' keyword passed as a parameter. There are plenty of examples that you'll find within the Input.lua or lenc script in every telltale game.
 
 ### Controller Index Override
