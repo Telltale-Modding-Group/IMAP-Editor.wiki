@@ -11,7 +11,8 @@ This page details how to set up the application. Be sure you pay close attention
 1. You download the latest release from [here](https://github.com/Telltale-Modding-Group/IMAP-Editor/releases). 
 2. Create a folder that will contain the editor application
 3. Then simply extract the zip file contents to the folder that you have created. 
-4. Run the **IMAP_Editor.exe** to run the editor.
+4. Download and run the installer for the **[Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk/)**.
+5. Run the **IMAP_Editor.exe** to run the editor.
 
 **If you do run into an issue, be sure to detail your experiences and issues that you encounter and post it as an issue [here](hhttps://github.com/Telltale-Modding-Group/IMAP-Editor/issues).**
 
