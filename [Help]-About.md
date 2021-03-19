@@ -12,12 +12,20 @@ This application is designed to edit ***.imap*** files that exist within a Tellt
 
 ### IMAP Fields
 
-- **Input Key Code** - is a dropdown containing all of the different input keys that you can set for the entry. Changing this will change the key to a different keybinding for which the current ***.imap*** entry is called for. *(Worth mentioning that not all input key codes are supported or will be displayed properly on some imap files)*
+- **Input Key Code**
 
-- **Event Type** - describes the type of event in which the input key code is dealt with. ***BEGIN*** occurs on the frame the key is pressed. ***END*** occurs on the frame the key is released.
+This is a dropdown containing all of the different input keys that you can set for the entry. Changing this will change the key to a different keybinding for which the current ***.imap*** entry is called for. *(Worth mentioning that not all input key codes are supported or will be displayed properly on some imap files)*
 
-- **Lua Script Function Name** - This input field binds a lua script function name to a function that is written within the lua script files of the game itself. 
+- **Event Type**
+
+This describes the type of event in which the input key code is dealt with. ***BEGIN*** occurs on the frame the key is pressed. ***END*** occurs on the frame the key is released.
+
+- **Lua Script Function Name**
+
+This input field binds a lua script function name to a function that is written within the lua script files of the game itself. 
 
 If you are developing and want to add your own entries you can change the name to your own Lua function to bind it to a key. NOTE: The function name needs to match the script function name it's calling EXACTLY. *(The function also has to be written as a proper input function, usually with an 'event' keyword passed as a parameter. There are plenty of examples that you'll find within the Input.lua script in every telltale game)*
 
-- **Controller Index Override** - This can be left untouched, the default value for this is -1. Through testing, it's been shown that this value doesn't seem to change even with keybinds to controllers. So leave it as is.
+- **Controller Index Override** 
+
+This can be left untouched, the default value for this is -1. Through testing, it's been shown that this value doesn't seem to change even with keybinds to controllers. So leave it as is.
