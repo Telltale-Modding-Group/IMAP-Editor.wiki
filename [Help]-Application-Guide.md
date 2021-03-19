@@ -26,6 +26,7 @@ Upon opening the application, you'll be greeted by the main window. The app will
 - **Open File** - Will open a short and small window that will ask you to locate the .imap file you wish to edit, as well as selecting the game version in which it came from (it needs to be exactly right)
 - **Save** - Save's the current .imap file that is opened and being edited.
 - **Save As** - Save's the current .imap file as a different name and location.
+- **Toggle App Theme** - (in Version 1.0.3 and above) Switches the UI Theme of the application from dark colors to light colors.
 
 ### IMAP Entries Section (Left Side)
 - **IMAP File Path** - This field displays the path of the current .imap file you have opened. You can also double-click this box to open a new .imap file.
